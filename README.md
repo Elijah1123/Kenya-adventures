@@ -1,1 +1,3 @@
 # Kenya-adventures
+
+npm install
